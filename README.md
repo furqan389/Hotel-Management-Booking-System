@@ -52,6 +52,7 @@ python hotel_management_system.py
 - Department: Artificial Intelligence
 - University: University of Layyah
 - Semester: 3rd Semester
+- Submitted to : Mr. Safi Ullah
 
 👨‍💻 Developer
 
