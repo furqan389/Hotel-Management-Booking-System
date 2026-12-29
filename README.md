@@ -56,7 +56,7 @@ python hotel_management_system.py
 
 👨‍💻 Developer
 
-Furqan Zulfiqar
+Muhammad Furqan
 
 BS Artificial Intelligence
 University of Layyah
@@ -64,3 +64,19 @@ University of Layyah
 ---
 
 Developed as an academic Data Structures project.
+---
+
+🖥️ Application Dashboard
+
+A preview of the Hotel Management & Booking System.
+
+"Hotel Management Dashboard" (dashboard_interface.png)
+
+Dashboard Overview
+
+- Total and available rooms
+- Customer management
+- Active bookings
+- Hotel revenue
+- Room status overview
+- Booking statistics
