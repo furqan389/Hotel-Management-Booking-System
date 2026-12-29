@@ -70,7 +70,7 @@ Developed as an academic Data Structures project.
 
 A preview of the Hotel Management & Booking System.
 
-"Hotel Management Dashboard" (dashboard_interface.png)
+![Hotel Management Dashboard](dashboard_interface.png)
 
 Dashboard Overview
 
